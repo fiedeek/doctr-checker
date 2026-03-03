@@ -1,0 +1,25 @@
+{
+  "blur": {
+    "critical": 21,
+    "warning": 50,
+    "large_image_threshold": 6000,
+    "large_image_critical": 3,
+    "large_image_warning": 12
+  },
+  "glare": {
+    "critical": 0.020,
+    "warning": 0.010,
+    "cluster_min_size": 1000,
+    "cluster_kernel_size": 30
+  },
+  "electronic_doc": {
+    "bright_threshold": 5.0,
+    "uniformity": 0.25,
+    "min_brightness": 200,
+    "max_clusters": 3
+  },
+  "ocr": {
+    "min_words": 10,
+    "few_words": 5
+  }
+}

@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+venv/
+.doctr/
+*.log
+.DS_Store
+config.json
